@@ -1,0 +1,79 @@
+[debug] [2026-01-14T18:00:58.757Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:00:58.761Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:00:58.762Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:00:58.973Z] Running auto auth
+[debug] [2026-01-14T18:00:58.973Z] Running auto auth
+[debug] [2026-01-14T18:00:58.973Z] Running auto auth
+[debug] [2026-01-14T18:00:58.974Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:58.974Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:58.974Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:58.975Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo [none]
+[debug] [2026-01-14T18:00:58.976Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo [none]
+[debug] [2026-01-14T18:00:58.976Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo [none]
+[debug] [2026-01-14T18:00:59.259Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo 200
+[debug] [2026-01-14T18:00:59.259Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo {"name":"projects/exam-generator-1764422144/billingInfo","projectId":"exam-generator-1764422144","billingAccountName":"billingAccounts/014AD2-95FF6F-F5B03A","billingEnabled":true}
+[debug] [2026-01-14T18:00:59.262Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.267Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.268Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.268Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.268Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.268Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.268Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.269Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [none]
+[debug] [2026-01-14T18:00:59.269Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.272Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo 200
+[debug] [2026-01-14T18:00:59.272Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo {"name":"projects/exam-generator-1764422144/billingInfo","projectId":"exam-generator-1764422144","billingAccountName":"billingAccounts/014AD2-95FF6F-F5B03A","billingEnabled":true}
+[debug] [2026-01-14T18:00:59.276Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.277Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.278Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.278Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.278Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.278Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.278Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.279Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [none]
+[debug] [2026-01-14T18:00:59.279Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.360Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo 200
+[debug] [2026-01-14T18:00:59.360Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo {"name":"projects/exam-generator-1764422144/billingInfo","projectId":"exam-generator-1764422144","billingAccountName":"billingAccounts/014AD2-95FF6F-F5B03A","billingEnabled":true}
+[debug] [2026-01-14T18:00:59.361Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.362Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.362Z] No OAuth tokens found
+[debug] [2026-01-14T18:00:59.362Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.362Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.363Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [none]
+[debug] [2026-01-14T18:00:59.363Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:00:59.363Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [none]
+[debug] [2026-01-14T18:00:59.363Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com x-goog-quota-user=projects/exam-generator-1764422144
+[debug] [2026-01-14T18:01:00.027Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com 403
+[debug] [2026-01-14T18:01:00.027Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [omitted]
+[debug] [2026-01-14T18:01:00.028Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com 403
+[debug] [2026-01-14T18:01:00.028Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [omitted]
+[debug] [2026-01-14T18:01:00.095Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com 403
+[debug] [2026-01-14T18:01:00.096Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseio.com [omitted]
+[debug] [2026-01-14T18:01:00.148Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-14T18:01:00.148Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.152Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-14T18:01:00.152Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.165Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-14T18:01:00.165Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.175Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-14T18:01:00.175Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.179Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:01:00.179Z] Running auto auth
+[debug] [2026-01-14T18:01:00.179Z] No OAuth tokens found
+[debug] [2026-01-14T18:01:00.179Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo [none]
+[debug] [2026-01-14T18:01:00.206Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com 200
+[debug] [2026-01-14T18:01:00.206Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.229Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com 200
+[debug] [2026-01-14T18:01:00.229Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/exam-generator-1764422144/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2026-01-14T18:01:00.233Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:01:00.233Z] Running auto auth
+[debug] [2026-01-14T18:01:00.233Z] No OAuth tokens found
+[debug] [2026-01-14T18:01:00.233Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo [none]
+[debug] [2026-01-14T18:01:00.413Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo 200
+[debug] [2026-01-14T18:01:00.413Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo {"name":"projects/exam-generator-1764422144/billingInfo","projectId":"exam-generator-1764422144","billingAccountName":"billingAccounts/014AD2-95FF6F-F5B03A","billingEnabled":true}
+[debug] [2026-01-14T18:01:00.414Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:01:00.414Z] Running auto auth
+[debug] [2026-01-14T18:01:00.797Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo 200
+[debug] [2026-01-14T18:01:00.798Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/exam-generator-1764422144/billingInfo {"name":"projects/exam-generator-1764422144/billingInfo","projectId":"exam-generator-1764422144","billingAccountName":"billingAccounts/014AD2-95FF6F-F5B03A","billingEnabled":true}
+[debug] [2026-01-14T18:01:00.799Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-14T18:01:00.799Z] Running auto auth
